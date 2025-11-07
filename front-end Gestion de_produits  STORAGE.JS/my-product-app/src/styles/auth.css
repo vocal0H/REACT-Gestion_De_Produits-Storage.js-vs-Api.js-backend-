@@ -1,0 +1,27 @@
+/*
+Gère le style visuel des pages SignIn et Register
+*/
+
+
+
+.auth-panel {
+  width: 420px;
+  margin: 40px auto;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  background: #fff;
+}
+.auth-panel h2 { margin: 0 0 12px; font-size: 20px; color: #222; }
+.auth-form { display: flex; flex-direction: column; gap: 8px; }
+.auth-form label { font-size: 13px; color:#555; }
+.auth-form input {
+  padding: 10px 12px; border:1px solid #ddd; border-radius:6px; font-size:14px;
+}
+.auth-btn {
+  margin-top: 8px; padding: 10px; border: none; background: #3b82f6; color: #fff; border-radius:6px; cursor:pointer;
+}
+.auth-btn:hover { opacity: 0.95; }
+.auth-error { color: #b91c1c; margin-top:6px; }
+.auth-note { margin-top: 12px; font-size: 13px; color: #666; }
+.link-btn { background: none; border: none; color: #d00; cursor: pointer; margin-left: 12px; }
